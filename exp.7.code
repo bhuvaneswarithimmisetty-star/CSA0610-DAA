@@ -1,0 +1,8 @@
+def recurrence(n):
+    if n == 1:
+        return 1
+    return recurrence(n-1) + n
+
+n = int(input("Enter n: "))
+print("Result =", recurrence(n))
+print("Time Complexity: O(n^2)")
