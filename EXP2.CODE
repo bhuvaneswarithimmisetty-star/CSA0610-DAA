@@ -1,0 +1,8 @@
+n = int(input("Enter n: "))
+arr = []
+
+for i in range(n):
+    arr.append(i)
+
+print("Array:", arr)
+print("Space Complexity: O(n)")
