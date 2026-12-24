@@ -1,0 +1,7 @@
+n = int(input("Enter n: "))
+
+for i in range(n):
+    print(i, end=" ")
+
+print("\nOmega: Ω(n)")
+print("Theta: Θ(n)")
