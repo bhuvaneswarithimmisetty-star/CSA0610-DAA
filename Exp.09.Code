@@ -1,0 +1,17 @@
+import math
+
+n = int(input("Enter n: "))
+
+a = 2
+b = 2
+d = 1
+
+if a == b ** d:
+    print("Master Theorem Case 2")
+    print("Time Complexity: O(n log n)")
+elif a > b ** d:
+    print("Master Theorem Case 1")
+    print("Time Complexity: O(n)")
+else:
+    print("Master Theorem Case 3")
+    print("Time Complexity: O(n)")
