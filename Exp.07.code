@@ -1,0 +1,10 @@
+def count(n):
+    if n == 0:
+        return 0
+    return 1 + count(n - 1)
+
+n = int(input("Enter n: "))
+
+print("Result:", count(n))
+print("Recurrence: T(n) = T(n-1) + 1")
+print("Time Complexity: O(n)")
