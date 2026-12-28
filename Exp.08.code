@@ -1,0 +1,9 @@
+def merge_work(n):
+    if n <= 1:
+        return 1
+    return 2 * merge_work(n // 2) + n
+
+n = int(input("Enter n: "))
+
+print("Total Work:", merge_work(n))
+print("Time Complexity: O(n log n)")
